@@ -1,0 +1,1067 @@
+patient_id,post_op_day,test_name,category,result,flag
+3001,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3001,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 86 bpm, post-CABG changes",normal
+3001,1,Troponin I,lab,0.24 ng/mL (post-operative elevation expected),info
+3001,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3001,2,INR / Coagulation,lab,"INR 1.6, PT 17.6s, aPTT 35.2s",normal
+3001,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3001,2,Blood glucose (fasting),lab,115 mg/dL,normal
+3001,3,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3001,3,Chest X-ray,imaging,"Clear lung fields bilaterally, sternotomy wires intact",normal
+3001,3,Blood glucose (fasting),lab,117 mg/dL,normal
+3001,4,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3001,4,Transthoracic echocardiogram (TTE),cardiac,"LVEF 54%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3002,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3002,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 85 bpm, post-CABG changes",normal
+3002,1,Troponin I,lab,0.06 ng/mL (post-operative elevation expected),normal
+3002,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3002,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 28.0s",normal
+3002,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3002,2,eGFR (calculated),lab,eGFR 54 mL/min/1.73m² (Cr 1.06),low
+3002,3,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3002,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3002,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3002,4,eGFR (calculated),lab,eGFR 74 mL/min/1.73m² (Cr 1.04),normal
+3002,5,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3002,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 49%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3003,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3003,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 85 bpm, post-CABG changes",normal
+3003,1,Troponin I,lab,0.14 ng/mL (post-operative elevation expected),info
+3003,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3003,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 31.0s",normal
+3003,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3003,3,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3003,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3003,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3003,5,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3003,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 58%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3004,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3004,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 87 bpm, post-CABG changes",normal
+3004,1,Troponin I,lab,0.23 ng/mL (post-operative elevation expected),info
+3004,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3004,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 36.8s",normal
+3004,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3004,3,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3004,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3004,4,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3004,5,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3004,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 45%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3004,6,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3004,6,Chest X-ray,imaging,"Interval improvement, minimal residual atelectasis",normal
+3005,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3005,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 93 bpm, post-CABG changes",normal
+3005,1,Troponin I,lab,0.18 ng/mL (post-operative elevation expected),info
+3005,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3005,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 31.8s",normal
+3005,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3005,3,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3005,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3005,4,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3005,5,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3005,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 55%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3005,6,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3005,6,Chest X-ray,imaging,"Resolving atelectasis, no effusion, clear costophrenic angles",normal
+3006,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3006,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 96 bpm, post-CABG changes",normal
+3006,1,Troponin I,lab,0.05 ng/mL (post-operative elevation expected),normal
+3006,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3006,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 40.7s",normal
+3006,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3006,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3006,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3006,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3006,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3006,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 45%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3006,6,Chest X-ray,imaging,"Interval improvement, minimal residual atelectasis",normal
+3007,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3007,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 94 bpm, post-CABG changes",normal
+3007,1,Troponin I,lab,0.22 ng/mL (post-operative elevation expected),info
+3007,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3007,2,INR / Coagulation,lab,"INR 1.8, PT 19.8s, aPTT 33.0s",normal
+3007,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3007,3,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3007,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3007,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3007,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3007,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 50%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3007,6,Chest X-ray,imaging,"Interval improvement, minimal residual atelectasis",normal
+3008,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3008,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 94 bpm, no ST changes",high
+3008,1,Troponin I,lab,0.24 ng/mL (post-operative elevation expected),info
+3008,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3008,2,INR / Coagulation,lab,"INR 1.2, PT 13.2s, aPTT 31.2s",normal
+3008,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3008,3,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3008,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3008,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3008,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3008,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 49%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3008,6,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3008,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3009,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3009,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 97 bpm, no ST changes",high
+3009,1,Troponin I,lab,0.23 ng/mL (post-operative elevation expected),info
+3009,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3009,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 96 bpm",high
+3009,2,INR / Coagulation,lab,"INR 1.4, PT 15.4s, aPTT 38.5s",normal
+3009,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3009,2,eGFR (calculated),lab,eGFR 42 mL/min/1.73m² (Cr 1.32),low
+3009,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3009,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3009,3,Blood glucose (fasting),lab,150 mg/dL,info
+3009,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3009,4,eGFR (calculated),lab,eGFR 68 mL/min/1.73m² (Cr 1.13),normal
+3009,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3009,5,Blood glucose (fasting),lab,123 mg/dL,normal
+3009,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 54%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3009,6,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3009,6,Chest X-ray,imaging,"Interval improvement, minimal residual atelectasis",normal
+3009,6,eGFR (calculated),lab,eGFR 49 mL/min/1.73m² (Cr 1.15),low
+3009,7,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3009,7,Blood glucose (fasting),lab,120 mg/dL,normal
+3009,8,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3009,8,eGFR (calculated),lab,eGFR 71 mL/min/1.73m² (Cr 1.08),normal
+3010,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3010,1,12-lead ECG,cardiac,"Sinus tachycardia, rate 103 bpm, no acute ST-T changes",high
+3010,1,Troponin I,lab,0.07 ng/mL (post-operative elevation expected),normal
+3010,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3010,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3010,2,INR / Coagulation,lab,"INR 1.6, PT 17.6s, aPTT 41.2s",normal
+3010,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3010,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3010,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3010,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3010,5,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3010,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 45%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3010,6,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3010,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3010,7,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3010,8,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3011,1,Chest X-ray (portable),imaging,"Bilateral atelectasis, mediastinal drains in situ, no pneumothorax",info
+3011,1,12-lead ECG,cardiac,"Sinus tachycardia, rate 120 bpm, no acute ST-T changes",high
+3011,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3011,1,Troponin I,lab,0.26 ng/mL (post-operative elevation expected),info
+3011,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3011,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3011,1,Arterial blood gas (ABG),lab,"pH 7.37, pO2 61, pCO2 43, Lactate 4.3",critical
+3011,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3011,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 133 bpm",high
+3011,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 34.2s",normal
+3011,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3011,2,Blood glucose (fasting),lab,135 mg/dL,normal
+3011,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3011,2,TSH (thyroid function),lab,TSH 1.27 mIU/L — within normal limits,normal
+3011,2,Serum magnesium,lab,2.2 mg/dL,normal
+3011,2,Reticulocyte count,lab,3.7% — adequate marrow response,info
+3011,2,Blood cultures (repeat),micro,No growth at 24h,info
+3011,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3011,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3011,3,Urinalysis,micro,"WBC 44/hpf, nitrite pos, LE pos",high
+3011,3,Arterial blood gas (ABG),lab,"pH 7.36, pO2 58, pCO2 42, Lactate 3.9",high
+3012,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3012,1,12-lead ECG,cardiac,"Sinus tachycardia, rate 105 bpm, no acute ST-T changes",high
+3012,1,Troponin I,lab,0.09 ng/mL (post-operative elevation expected),normal
+3012,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3012,1,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3012,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3012,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 109 bpm",high
+3012,2,INR / Coagulation,lab,"INR 1.4, PT 15.4s, aPTT 40.4s",normal
+3012,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3012,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3012,2,TSH (thyroid function),lab,TSH 1.68 mIU/L — within normal limits,normal
+3012,2,Serum magnesium,lab,1.7 mg/dL,normal
+3012,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3012,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3012,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3012,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3013,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3013,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 97 bpm, post-CABG changes",normal
+3013,1,Troponin I,lab,0.06 ng/mL (post-operative elevation expected),normal
+3013,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3013,2,INR / Coagulation,lab,"INR 1.4, PT 15.4s, aPTT 41.5s",normal
+3013,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3013,3,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3013,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3013,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3013,5,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3013,6,Chest X-ray,imaging,"Interval improvement, minimal residual atelectasis",normal
+3014,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3014,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 95 bpm, no ST changes",high
+3014,1,Troponin I,lab,0.17 ng/mL (post-operative elevation expected),info
+3014,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3014,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3014,2,INR / Coagulation,lab,"INR 1.2, PT 13.2s, aPTT 30.1s",normal
+3014,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3014,2,Blood glucose (fasting),lab,198 mg/dL,high
+3014,2,Transthoracic echocardiogram (TTE),cardiac,"LVEF 50%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3015,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3015,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 101 bpm, no ST changes",high
+3015,1,Troponin I,lab,0.07 ng/mL (post-operative elevation expected),normal
+3015,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3015,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3015,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 35.4s",normal
+3015,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3015,3,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3015,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3015,4,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3015,5,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3015,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 55%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3016,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3016,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 99 bpm, no ST changes",high
+3016,1,Troponin I,lab,0.2 ng/mL (post-operative elevation expected),info
+3016,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3016,1,Urinalysis,micro,"WBC 5/hpf, nitrite neg, LE neg",normal
+3016,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3016,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 99 bpm",high
+3016,2,INR / Coagulation,lab,"INR 1.1, PT 12.1s, aPTT 36.1s",normal
+3016,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3016,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3016,2,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3016,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3016,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3016,3,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3016,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3016,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3016,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3017,1,Chest X-ray (portable),imaging,"Left-sided pleural effusion, bilateral atelectasis",info
+3017,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 125 bpm, no ST changes",high
+3017,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3017,1,Troponin I,lab,0.27 ng/mL (post-operative elevation expected),info
+3017,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3017,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3017,1,Urinalysis,micro,"WBC 10/hpf, nitrite neg, LE neg",normal
+3017,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3017,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 125 bpm",high
+3017,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 37.4s",normal
+3017,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3017,2,eGFR (calculated),lab,eGFR 36 mL/min/1.73m² (Cr 1.92),low
+3017,2,Blood glucose (fasting),lab,138 mg/dL,normal
+3017,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3017,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3017,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3017,3,Urinalysis,micro,"WBC 40/hpf, nitrite pos, LE pos",high
+3017,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 34%, mild global hypokinesis, no significant valvular dysfunction",low
+3017,4,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3017,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3017,4,eGFR (calculated),lab,eGFR 22 mL/min/1.73m² (Cr 2.28),critical
+3017,4,Renal panel (BMP),lab,"Cr 2.28 (up from 1.91), BUN 25, K+ 4.9",high
+3017,5,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3017,6,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3017,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3017,6,eGFR (calculated),lab,eGFR 33 mL/min/1.73m² (Cr 1.63),low
+3017,6,Blood glucose (fasting),lab,100 mg/dL,normal
+3017,6,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3017,6,Urinalysis,micro,"WBC 40/hpf, nitrite pos, LE pos",high
+3017,7,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3017,7,Urinalysis,micro,"WBC 42/hpf, nitrite pos, LE pos",high
+3017,7,Renal panel (BMP),lab,"Cr 1.94 (up from 1.63), BUN 22, K+ 4.5",high
+3017,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 35%, mild global hypokinesis, no significant valvular dysfunction",low
+3017,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3017,8,eGFR (calculated),lab,eGFR 40 mL/min/1.73m² (Cr 1.76),low
+3017,8,Blood glucose (fasting),lab,131 mg/dL,normal
+3017,8,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3017,9,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3017,9,Blood glucose (fasting),lab,162 mg/dL,info
+3017,9,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3017,10,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3017,10,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3017,10,eGFR (calculated),lab,eGFR 40 mL/min/1.73m² (Cr 1.37),low
+3017,10,Blood glucose (fasting),lab,107 mg/dL,normal
+3017,11,Blood cultures (aerobic + anaerobic),micro,Gram-positive cocci in clusters — Staph epidermidis (likely contaminant),info
+3017,11,Renal panel (BMP),lab,"Cr 1.63 (up from 1.37), BUN 17, K+ 4.3",high
+3017,12,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3017,12,eGFR (calculated),lab,eGFR 47 mL/min/1.73m² (Cr 1.53),low
+3017,12,Blood glucose (fasting),lab,167 mg/dL,info
+3017,12,TSH (thyroid function),lab,TSH 3.39 mIU/L — within normal limits,normal
+3017,12,Serum magnesium,lab,2.2 mg/dL,normal
+3018,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3018,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 99 bpm, no ST changes",high
+3018,1,Troponin I,lab,0.09 ng/mL (post-operative elevation expected),normal
+3018,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3018,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 32.1s",normal
+3018,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3018,2,Transthoracic echocardiogram (TTE),cardiac,"LVEF 50%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3019,1,Chest X-ray (portable),imaging,"Left-sided pleural effusion, bilateral atelectasis",info
+3019,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 126 bpm, no ST changes",high
+3019,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3019,1,Troponin I,lab,0.12 ng/mL (post-operative elevation expected),info
+3019,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3019,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,1,Urinalysis,micro,"WBC 11/hpf, nitrite neg, LE neg",high
+3019,1,Drain fluid analysis,micro,"Serosanguinous, protein 2.8 g/dL, LDH 248, no organisms on gram stain",info
+3019,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3019,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 119 bpm",high
+3019,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 35.1s",normal
+3019,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3019,2,eGFR (calculated),lab,eGFR 27 mL/min/1.73m² (Cr 1.91),critical
+3019,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,2,Urinalysis,micro,"WBC 44/hpf, nitrite pos, LE pos",high
+3019,2,Arterial blood gas (ABG),lab,"pH 7.33, pO2 67, pCO2 46, Lactate 3.0",critical
+3019,2,Drain fluid analysis,micro,"Serosanguinous, protein 3.7 g/dL, LDH 181, no organisms on gram stain",info
+3019,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3019,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 50%, no significant valvular dysfunction",normal
+3019,3,Procalcitonin,lab,3.41 ng/mL — suggestive of bacterial infection,critical
+3019,3,Drain fluid analysis,micro,"Serosanguinous, protein 2.3 g/dL, LDH 174, no organisms on gram stain",info
+3019,4,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3019,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,4,eGFR (calculated),lab,eGFR 33 mL/min/1.73m² (Cr 2.07),low
+3019,4,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,4,Urinalysis,micro,"WBC 29/hpf, nitrite pos, LE pos",high
+3019,4,Arterial blood gas (ABG),lab,"pH 7.33, pO2 66, pCO2 46, Lactate 2.1",critical
+3019,5,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3019,5,Urinalysis,micro,"WBC 6/hpf, nitrite neg, LE neg",normal
+3019,5,Procalcitonin,lab,3.6 ng/mL — suggestive of bacterial infection,critical
+3019,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,6,eGFR (calculated),lab,eGFR 37 mL/min/1.73m² (Cr 1.88),low
+3019,6,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3019,6,Arterial blood gas (ABG),lab,"pH 7.33, pO2 67, pCO2 46, Lactate 3.2",critical
+3019,7,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3019,7,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 49%, no significant valvular dysfunction",info
+3019,7,Procalcitonin,lab,3.48 ng/mL — suggestive of bacterial infection,critical
+3019,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,8,eGFR (calculated),lab,eGFR 28 mL/min/1.73m² (Cr 1.83),critical
+3019,8,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,8,Urinalysis,micro,"WBC 14/hpf, nitrite neg, LE neg",high
+3019,8,Arterial blood gas (ABG),lab,"pH 7.33, pO2 67, pCO2 46, Lactate 3.9",critical
+3019,10,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,10,eGFR (calculated),lab,eGFR 47 mL/min/1.73m² (Cr 1.53),low
+3019,10,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,10,Urinalysis,micro,"WBC 17/hpf, nitrite neg, LE pos",high
+3019,10,Arterial blood gas (ABG),lab,"pH 7.33, pO2 68, pCO2 46, Lactate 2.3",critical
+3019,10,Procalcitonin,lab,3.73 ng/mL — suggestive of bacterial infection,critical
+3019,11,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,11,Renal panel (BMP),lab,"Cr 1.97 (up from 1.53), BUN 21, K+ 4.4",high
+3019,11,Urine microscopy,micro,Muddy brown casts — consistent with ATN,info
+3019,11,Reticulocyte count,lab,3.3% — adequate marrow response,info
+3019,12,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,12,eGFR (calculated),lab,eGFR 29 mL/min/1.73m² (Cr 1.79),critical
+3019,12,Urinalysis,micro,"WBC 3/hpf, nitrite neg, LE neg",normal
+3019,12,Reticulocyte count,lab,3.2% — adequate marrow response,info
+3019,13,Reticulocyte count,lab,1.9% — adequate marrow response,info
+3019,14,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,14,eGFR (calculated),lab,eGFR 38 mL/min/1.73m² (Cr 1.85),low
+3019,14,Reticulocyte count,lab,2.7% — adequate marrow response,info
+3019,14,Transthoracic echocardiogram (TTE),cardiac,"LVEF 36%, mild global hypokinesis, small pericardial effusion (no tamponade), no significant valvular dysfunction",low
+3019,15,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3019,15,Reticulocyte count,lab,1.9% — adequate marrow response,info
+3019,16,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,16,eGFR (calculated),lab,eGFR 29 mL/min/1.73m² (Cr 1.78),critical
+3019,16,Reticulocyte count,lab,1.7% — adequate marrow response,info
+3019,17,Reticulocyte count,lab,2.5% — adequate marrow response,info
+3019,18,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3019,18,eGFR (calculated),lab,eGFR 31 mL/min/1.73m² (Cr 1.67),low
+3019,18,Reticulocyte count,lab,1.9% — adequate marrow response,info
+3019,19,Renal panel (BMP),lab,"Cr 1.94 (up from 1.67), BUN 27, K+ 4.2",high
+3019,19,Reticulocyte count,lab,3.2% — adequate marrow response,info
+3020,1,Chest X-ray (portable),imaging,"Bilateral atelectasis, mediastinal drains in situ, no pneumothorax",info
+3020,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 115 bpm, no ST changes",high
+3020,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3020,1,Troponin I,lab,0.12 ng/mL (post-operative elevation expected),info
+3020,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3020,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,1,Urinalysis,micro,"WBC 38/hpf, nitrite pos, LE pos",high
+3020,1,Drain fluid analysis,micro,"Serosanguinous, protein 3.1 g/dL, LDH 134, no organisms on gram stain",info
+3020,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3020,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 130 bpm",high
+3020,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 30.4s",normal
+3020,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3020,2,Blood glucose (fasting),lab,167 mg/dL,info
+3020,2,Arterial blood gas (ABG),lab,"pH 7.33, pO2 66, pCO2 46, Lactate 3.2",critical
+3020,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3020,3,Blood glucose (fasting),lab,174 mg/dL,info
+3020,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 49%, no significant valvular dysfunction",info
+3020,3,Procalcitonin,lab,2.56 ng/mL — suggestive of bacterial infection,critical
+3020,3,Drain fluid analysis,micro,"Serosanguinous, protein 2.4 g/dL, LDH 250, no organisms on gram stain",info
+3020,4,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3020,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3020,4,Blood glucose (fasting),lab,147 mg/dL,info
+3020,4,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,4,Urinalysis,micro,"WBC 16/hpf, nitrite neg, LE pos",high
+3020,4,Arterial blood gas (ABG),lab,"pH 7.33, pO2 66, pCO2 46, Lactate 4.0",critical
+3020,5,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3020,5,Blood glucose (fasting),lab,147 mg/dL,info
+3020,5,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,5,Procalcitonin,lab,0.81 ng/mL,high
+3020,5,Drain fluid analysis,micro,"Serosanguinous, protein 3.9 g/dL, LDH 257, no organisms on gram stain",info
+3020,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3020,6,Blood glucose (fasting),lab,145 mg/dL,info
+3020,6,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,6,Urinalysis,micro,"WBC 38/hpf, nitrite pos, LE pos",high
+3020,6,Arterial blood gas (ABG),lab,"pH 7.33, pO2 66, pCO2 46, Lactate 2.9",critical
+3020,6,Drain fluid analysis,micro,"Serosanguinous, protein 3.3 g/dL, LDH 183, no organisms on gram stain",info
+3020,7,Blood glucose (fasting),lab,123 mg/dL,normal
+3020,7,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,7,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3020,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 43%, no significant valvular dysfunction",info
+3020,7,Procalcitonin,lab,0.9 ng/mL,high
+3020,8,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3020,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3020,8,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,8,Urinalysis,micro,"WBC 3/hpf, nitrite neg, LE neg",normal
+3020,8,Arterial blood gas (ABG),lab,"pH 7.33, pO2 66, pCO2 46, Lactate 2.1",critical
+3020,9,Blood glucose (fasting),lab,109 mg/dL,normal
+3020,9,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,10,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3020,10,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3020,10,Urinalysis,micro,"WBC 11/hpf, nitrite neg, LE neg",high
+3020,10,TSH (thyroid function),lab,TSH 1.81 mIU/L — within normal limits,normal
+3020,10,Serum magnesium,lab,2.2 mg/dL,normal
+3020,10,Arterial blood gas (ABG),lab,"pH 7.33, pO2 66, pCO2 46, Lactate 2.9",critical
+3020,10,Procalcitonin,lab,2.68 ng/mL — suggestive of bacterial infection,critical
+3020,11,Blood glucose (fasting),lab,154 mg/dL,info
+3020,11,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,11,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3020,11,Reticulocyte count,lab,2.1% — adequate marrow response,info
+3020,12,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3020,12,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,12,Urinalysis,micro,"WBC 3/hpf, nitrite neg, LE neg",normal
+3020,13,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,13,Urinalysis,micro,"WBC 5/hpf, nitrite neg, LE neg",normal
+3020,13,TSH (thyroid function),lab,TSH 2.03 mIU/L — within normal limits,normal
+3020,13,Serum magnesium,lab,1.7 mg/dL,normal
+3020,13,Reticulocyte count,lab,1.6% — adequate marrow response,info
+3020,14,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3020,14,Blood glucose (fasting),lab,125 mg/dL,normal
+3020,14,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,14,Reticulocyte count,lab,2.1% — adequate marrow response,info
+3020,14,Transthoracic echocardiogram (TTE),cardiac,"LVEF 42%, no significant valvular dysfunction",info
+3020,14,Drain fluid analysis,micro,"Serosanguinous, protein 3.3 g/dL, LDH 114, no organisms on gram stain",info
+3020,15,Blood glucose (fasting),lab,159 mg/dL,info
+3020,15,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,15,Reticulocyte count,lab,2.5% — adequate marrow response,info
+3020,16,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3020,16,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,16,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3020,16,Drain fluid analysis,micro,"Serosanguinous, protein 3.0 g/dL, LDH 160, no organisms on gram stain",info
+3020,17,Blood glucose (fasting),lab,117 mg/dL,normal
+3020,17,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3020,17,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3020,17,Reticulocyte count,lab,3.7% — adequate marrow response,info
+3020,17,Drain fluid analysis,micro,"Serosanguinous, protein 2.6 g/dL, LDH 200, no organisms on gram stain",info
+3021,1,Chest X-ray (portable),imaging,"Bilateral basal atelectasis, small left pleural effusion",info
+3021,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 101 bpm, no ST changes",high
+3021,1,Troponin I,lab,0.17 ng/mL (post-operative elevation expected),info
+3021,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3021,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3021,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3021,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 108 bpm",high
+3021,2,INR / Coagulation,lab,"INR 1.8, PT 19.8s, aPTT 30.5s",normal
+3021,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3021,2,Blood glucose (fasting),lab,186 mg/dL,high
+3021,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3021,2,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3021,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3021,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3021,4,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3021,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3021,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3021,6,Blood glucose (fasting),lab,161 mg/dL,info
+3021,7,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3021,7,Blood glucose (fasting),lab,133 mg/dL,normal
+3021,8,Blood glucose (fasting),lab,101 mg/dL,normal
+3021,9,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3021,10,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3021,11,Blood glucose (fasting),lab,103 mg/dL,normal
+3021,12,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3022,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3022,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 91 bpm, post-CABG changes",normal
+3022,1,Troponin I,lab,0.08 ng/mL (post-operative elevation expected),normal
+3022,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3022,1,Transthoracic echocardiogram (TTE),cardiac,"LVEF 55%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3023,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3023,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 105 bpm, no ST changes",high
+3023,1,Troponin I,lab,0.07 ng/mL (post-operative elevation expected),normal
+3023,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3023,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3023,1,Urinalysis,micro,"WBC 5/hpf, nitrite neg, LE neg",normal
+3023,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3023,2,INR / Coagulation,lab,"INR 1.1, PT 12.1s, aPTT 31.1s",normal
+3023,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3023,2,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3023,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3023,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3023,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3023,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3023,6,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3023,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3023,9,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3023,9,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3023,10,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3024,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3024,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 98 bpm, post-CABG changes",normal
+3024,1,Troponin I,lab,0.17 ng/mL (post-operative elevation expected),info
+3024,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3024,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3024,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 102 bpm",high
+3024,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 36.3s",normal
+3024,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3024,2,TSH (thyroid function),lab,TSH 1.11 mIU/L — within normal limits,normal
+3024,2,Serum magnesium,lab,2.0 mg/dL,normal
+3024,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3024,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3025,1,Chest X-ray (portable),imaging,"Bilateral atelectasis, mediastinal drains in situ, no pneumothorax",info
+3025,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 106 bpm, no ST changes",high
+3025,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3025,1,Troponin I,lab,0.68 ng/mL (post-operative elevation expected),high
+3025,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3025,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3025,1,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3025,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3025,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 114 bpm",high
+3025,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 41.8s",normal
+3025,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3025,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3025,2,Urinalysis,micro,"WBC 38/hpf, nitrite pos, LE pos",high
+3025,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3025,3,Blood glucose (fasting),lab,194 mg/dL,high
+3025,3,Urinalysis,micro,"WBC 41/hpf, nitrite pos, LE pos",high
+3025,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 49%, no significant valvular dysfunction",info
+3025,4,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3025,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3025,4,Blood glucose (fasting),lab,152 mg/dL,info
+3025,4,Urinalysis,micro,"WBC 18/hpf, nitrite neg, LE pos",high
+3025,5,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3025,5,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3025,5,Urinalysis,micro,"WBC 36/hpf, nitrite pos, LE pos",high
+3025,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3025,6,Blood glucose (fasting),lab,112 mg/dL,normal
+3025,6,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3025,7,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3025,7,Blood glucose (fasting),lab,155 mg/dL,info
+3025,7,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3025,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 32%, mild global hypokinesis, no significant valvular dysfunction",low
+3025,8,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3025,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3025,8,Blood glucose (fasting),lab,124 mg/dL,normal
+3025,9,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3025,10,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3025,11,Blood glucose (fasting),lab,120 mg/dL,normal
+3026,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3026,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 98 bpm, post-CABG changes",normal
+3026,1,Troponin I,lab,0.15 ng/mL (post-operative elevation expected),info
+3026,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3026,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3026,2,INR / Coagulation,lab,"INR 1.1, PT 12.1s, aPTT 40.1s",normal
+3026,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3026,2,eGFR (calculated),lab,eGFR 54 mL/min/1.73m² (Cr 1.36),low
+3026,2,Transthoracic echocardiogram (TTE),cardiac,"LVEF 54%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3027,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3027,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 98 bpm, no ST changes",high
+3027,1,Troponin I,lab,0.23 ng/mL (post-operative elevation expected),info
+3027,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3027,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3027,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 98 bpm",high
+3027,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 35.0s",normal
+3027,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3027,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3027,2,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3027,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3027,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3027,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3027,4,Blood glucose (fasting),lab,115 mg/dL,normal
+3027,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3027,5,Blood glucose (fasting),lab,132 mg/dL,normal
+3027,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3027,6,Blood glucose (fasting),lab,145 mg/dL,info
+3027,7,Blood glucose (fasting),lab,101 mg/dL,normal
+3027,8,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3028,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3028,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 99 bpm, no ST changes",high
+3028,1,Troponin I,lab,0.15 ng/mL (post-operative elevation expected),info
+3028,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3028,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3028,2,12-lead ECG,cardiac,"Sinus tachycardia 102 bpm, no ischemic changes",high
+3028,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 36.2s",normal
+3028,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3028,2,eGFR (calculated),lab,eGFR 53 mL/min/1.73m² (Cr 1.42),low
+3028,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3028,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3028,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3028,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3028,4,eGFR (calculated),lab,eGFR 63 mL/min/1.73m² (Cr 1.23),normal
+3028,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3028,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3028,6,eGFR (calculated),lab,eGFR 70 mL/min/1.73m² (Cr 1.11),normal
+3028,8,eGFR (calculated),lab,eGFR 47 mL/min/1.73m² (Cr 1.21),low
+3029,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3029,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 101 bpm, no ST changes",high
+3029,1,Troponin I,lab,0.2 ng/mL (post-operative elevation expected),info
+3029,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3029,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3029,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 102 bpm",high
+3029,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 30.4s",normal
+3029,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3029,2,Blood glucose (fasting),lab,175 mg/dL,info
+3029,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3029,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3029,3,Blood glucose (fasting),lab,186 mg/dL,high
+3029,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3029,4,Blood glucose (fasting),lab,125 mg/dL,normal
+3029,5,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3029,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 56%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3030,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3030,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 103 bpm, no ST changes",high
+3030,1,Troponin I,lab,0.21 ng/mL (post-operative elevation expected),info
+3030,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3030,1,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3030,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3030,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 101 bpm",high
+3030,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 39.0s",normal
+3030,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3030,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3030,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3030,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3030,5,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3030,6,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3030,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3031,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3031,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 99 bpm, post-CABG changes",normal
+3031,1,Troponin I,lab,0.22 ng/mL (post-operative elevation expected),info
+3031,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3031,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3031,2,12-lead ECG,cardiac,"Sinus tachycardia 100 bpm, no ischemic changes",high
+3031,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 30.1s",normal
+3031,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3031,2,eGFR (calculated),lab,eGFR 40 mL/min/1.73m² (Cr 1.36),low
+3031,2,Blood glucose (fasting),lab,151 mg/dL,info
+3031,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3031,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3031,3,Blood glucose (fasting),lab,179 mg/dL,info
+3031,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3031,4,eGFR (calculated),lab,eGFR 51 mL/min/1.73m² (Cr 1.41),low
+3031,4,Blood glucose (fasting),lab,122 mg/dL,normal
+3031,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3031,5,Blood glucose (fasting),lab,155 mg/dL,info
+3031,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 50%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3031,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3031,6,eGFR (calculated),lab,eGFR 58 mL/min/1.73m² (Cr 1.27),low
+3031,7,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3032,1,Chest X-ray (portable),imaging,"Bilateral atelectasis, mediastinal drains in situ, no pneumothorax",info
+3032,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 113 bpm, no ST changes",high
+3032,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3032,1,Troponin I,lab,0.21 ng/mL (post-operative elevation expected),info
+3032,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3032,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3032,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3032,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 110 bpm",high
+3032,2,INR / Coagulation,lab,"INR 1.4, PT 15.4s, aPTT 30.1s",normal
+3032,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3032,2,eGFR (calculated),lab,eGFR 39 mL/min/1.73m² (Cr 1.85),low
+3032,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3032,2,Renal panel (BMP),lab,"Cr 1.85 (up from 1.63), BUN 20, K+ 4.0",high
+3032,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3032,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3032,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 46%, no significant valvular dysfunction",info
+3032,4,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3032,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3032,4,eGFR (calculated),lab,eGFR 43 mL/min/1.73m² (Cr 1.70),low
+3032,5,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3032,5,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3032,5,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3032,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3032,6,eGFR (calculated),lab,eGFR 34 mL/min/1.73m² (Cr 1.62),low
+3033,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3033,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 100 bpm, post-CABG changes",normal
+3033,1,Troponin I,lab,0.18 ng/mL (post-operative elevation expected),info
+3033,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3033,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3033,2,INR / Coagulation,lab,"INR 1.0, PT 11.0s, aPTT 38.2s",normal
+3033,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3033,2,Blood glucose (fasting),lab,160 mg/dL,info
+3033,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3033,2,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3033,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3033,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3033,3,Blood glucose (fasting),lab,116 mg/dL,normal
+3033,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3033,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3033,5,Blood glucose (fasting),lab,97 mg/dL,normal
+3033,6,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3033,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3033,6,Blood glucose (fasting),lab,147 mg/dL,info
+3033,7,Blood glucose (fasting),lab,136 mg/dL,normal
+3033,8,Blood glucose (fasting),lab,112 mg/dL,normal
+3033,9,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3033,9,Blood glucose (fasting),lab,168 mg/dL,info
+3033,10,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3034,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3034,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 99 bpm, post-CABG changes",normal
+3034,1,Troponin I,lab,0.2 ng/mL (post-operative elevation expected),info
+3034,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3034,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3034,2,INR / Coagulation,lab,"INR 1.1, PT 12.1s, aPTT 38.3s",normal
+3034,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3034,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3034,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3034,4,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3034,4,Blood glucose (fasting),lab,105 mg/dL,normal
+3035,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3035,1,12-lead ECG,cardiac,"Sinus tachycardia, rate 104 bpm, no acute ST-T changes",high
+3035,1,Troponin I,lab,0.05 ng/mL (post-operative elevation expected),normal
+3035,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3035,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3035,2,INR / Coagulation,lab,"INR 1.6, PT 17.6s, aPTT 29.5s",normal
+3035,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3035,2,Transthoracic echocardiogram (TTE),cardiac,"LVEF 54%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3036,1,Chest X-ray (portable),imaging,"Left-sided pleural effusion, bilateral atelectasis",info
+3036,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 102 bpm, no ST changes",high
+3036,1,Troponin I,lab,0.15 ng/mL (post-operative elevation expected),info
+3036,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3036,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3036,1,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3036,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3036,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 101 bpm",high
+3036,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 40.5s",normal
+3036,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3036,2,Blood glucose (fasting),lab,177 mg/dL,info
+3036,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3036,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3036,3,Blood glucose (fasting),lab,133 mg/dL,normal
+3036,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3036,4,Blood glucose (fasting),lab,161 mg/dL,info
+3036,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3036,5,Blood glucose (fasting),lab,151 mg/dL,info
+3036,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3036,6,Blood glucose (fasting),lab,102 mg/dL,normal
+3037,1,Chest X-ray (portable),imaging,"Bilateral basal atelectasis, small left pleural effusion",info
+3037,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 107 bpm, no ST changes",high
+3037,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3037,1,Troponin I,lab,0.21 ng/mL (post-operative elevation expected),info
+3037,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3037,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3037,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3037,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 118 bpm",high
+3037,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 28.7s",normal
+3037,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3037,2,Blood glucose (fasting),lab,122 mg/dL,normal
+3037,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3037,2,Urinalysis,micro,"WBC 49/hpf, nitrite pos, LE pos",high
+3037,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3037,3,Blood glucose (fasting),lab,124 mg/dL,normal
+3037,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3037,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 40%, small pericardial effusion (no tamponade), no significant valvular dysfunction",info
+3037,4,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3037,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3037,4,Blood glucose (fasting),lab,134 mg/dL,normal
+3037,5,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3037,5,Blood glucose (fasting),lab,112 mg/dL,normal
+3037,5,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3037,5,Urinalysis,micro,"WBC 6/hpf, nitrite neg, LE neg",normal
+3037,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3037,6,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3037,7,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3037,7,Blood glucose (fasting),lab,107 mg/dL,normal
+3037,7,Blood cultures (aerobic + anaerobic),micro,Gram-positive cocci in clusters — Staph epidermidis (likely contaminant),info
+3037,7,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3037,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 31%, mild global hypokinesis, small pericardial effusion (no tamponade), no significant valvular dysfunction",low
+3037,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3037,8,Blood glucose (fasting),lab,142 mg/dL,info
+3038,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3038,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 91 bpm, post-CABG changes",normal
+3038,1,Troponin I,lab,0.16 ng/mL (post-operative elevation expected),info
+3038,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3038,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3038,2,INR / Coagulation,lab,"INR 1.4, PT 15.4s, aPTT 28.2s",normal
+3038,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3038,3,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3038,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3038,4,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3038,4,Transthoracic echocardiogram (TTE),cardiac,"LVEF 58%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3039,1,Chest X-ray (portable),imaging,"Bilateral atelectasis, mediastinal drains in situ, no pneumothorax",info
+3039,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 128 bpm, no ST changes",high
+3039,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3039,1,Troponin I,lab,0.1 ng/mL (post-operative elevation expected),normal
+3039,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3039,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3039,1,Urinalysis,micro,"WBC 35/hpf, nitrite pos, LE pos",high
+3039,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3039,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 123 bpm",high
+3039,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 41.6s",normal
+3039,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3039,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3039,2,Urinalysis,micro,"WBC 25/hpf, nitrite pos, LE pos",high
+3039,2,Renal panel (BMP),lab,"Cr 2.19 (up from 1.94), BUN 24, K+ 4.8",high
+3039,2,Arterial blood gas (ABG),lab,"pH 7.33, pO2 67, pCO2 46, Lactate 3.1",critical
+3039,2,Drain fluid analysis,micro,"Serosanguinous, protein 3.2 g/dL, LDH 254, no organisms on gram stain",info
+3039,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3039,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3039,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 32%, mild global hypokinesis, no significant valvular dysfunction",low
+3039,3,Procalcitonin,lab,3.4 ng/mL — suggestive of bacterial infection,critical
+3039,3,Drain fluid analysis,micro,"Serosanguinous, protein 3.0 g/dL, LDH 247, no organisms on gram stain",info
+3039,4,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3039,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3039,4,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3039,4,Urinalysis,micro,"WBC 30/hpf, nitrite pos, LE pos",high
+3039,4,Renal panel (BMP),lab,"Cr 2.05 (up from 1.81), BUN 28, K+ 4.9",high
+3039,4,Arterial blood gas (ABG),lab,"pH 7.33, pO2 65, pCO2 46, Lactate 3.7",critical
+3039,5,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3039,5,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3039,5,Procalcitonin,lab,1.48 ng/mL,high
+3039,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3039,6,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3039,6,Urinalysis,micro,"WBC 0/hpf, nitrite neg, LE neg",normal
+3039,6,Arterial blood gas (ABG),lab,"pH 7.33, pO2 67, pCO2 46, Lactate 3.4",critical
+3039,6,Drain fluid analysis,micro,"Serosanguinous, protein 2.8 g/dL, LDH 264, no organisms on gram stain",info
+3039,7,Urinalysis,micro,"WBC 46/hpf, nitrite pos, LE pos",high
+3039,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 50%, no significant valvular dysfunction",normal
+3039,7,Procalcitonin,lab,2.37 ng/mL — suggestive of bacterial infection,critical
+3039,8,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3039,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3039,8,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3039,8,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3039,8,Arterial blood gas (ABG),lab,"pH 7.33, pO2 67, pCO2 46, Lactate 2.5",critical
+3039,9,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3039,9,Urinalysis,micro,"WBC 6/hpf, nitrite neg, LE neg",normal
+3040,1,Chest X-ray (portable),imaging,"Bilateral basal atelectasis, small left pleural effusion",info
+3040,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 116 bpm, no ST changes",high
+3040,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3040,1,Troponin I,lab,0.68 ng/mL (post-operative elevation expected),high
+3040,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3040,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3040,1,Urinalysis,micro,"WBC 6/hpf, nitrite neg, LE neg",normal
+3040,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3040,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 119 bpm",high
+3040,2,INR / Coagulation,lab,"INR 2.0, PT 22.0s, aPTT 33.8s",normal
+3040,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3040,2,Blood glucose (fasting),lab,184 mg/dL,high
+3040,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3040,2,Urinalysis,micro,"WBC 24/hpf, nitrite pos, LE pos",high
+3040,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3040,3,Blood glucose (fasting),lab,181 mg/dL,high
+3040,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3040,3,Urinalysis,micro,"WBC 8/hpf, nitrite neg, LE neg",normal
+3040,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 41%, no significant valvular dysfunction",info
+3040,4,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3040,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3040,4,Blood cultures (aerobic + anaerobic),micro,Gram-positive cocci in clusters — Staph epidermidis (likely contaminant),info
+3040,4,Urinalysis,micro,"WBC 6/hpf, nitrite neg, LE neg",normal
+3040,5,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3040,5,Blood glucose (fasting),lab,134 mg/dL,normal
+3040,5,Urinalysis,micro,"WBC 45/hpf, nitrite pos, LE pos",high
+3040,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3040,6,Blood cultures (aerobic + anaerobic),micro,Gram-positive cocci in clusters — Staph epidermidis (likely contaminant),info
+3040,6,Urinalysis,micro,"WBC 0/hpf, nitrite neg, LE neg",normal
+3040,7,Blood glucose (fasting),lab,163 mg/dL,info
+3040,7,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3040,7,Urinalysis,micro,"WBC 0/hpf, nitrite neg, LE neg",normal
+3040,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 32%, mild global hypokinesis, no significant valvular dysfunction",low
+3040,8,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3040,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3040,8,TSH (thyroid function),lab,TSH 3.32 mIU/L — within normal limits,normal
+3040,8,Serum magnesium,lab,1.8 mg/dL,normal
+3041,1,Chest X-ray (portable),imaging,"Left-sided pleural effusion, bilateral atelectasis",info
+3041,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 111 bpm, no ST changes",high
+3041,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3041,1,Troponin I,lab,0.47 ng/mL (post-operative elevation expected),high
+3041,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3041,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3041,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3041,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 119 bpm",high
+3041,2,INR / Coagulation,lab,"INR 2.1, PT 23.1s, aPTT 31.0s",high
+3041,2,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3041,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3041,2,Urinalysis,micro,"WBC 29/hpf, nitrite pos, LE pos",high
+3041,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3041,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3041,3,Urinalysis,micro,"WBC 48/hpf, nitrite pos, LE pos",high
+3041,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 39%, mild global hypokinesis, small pericardial effusion (no tamponade), no significant valvular dysfunction",low
+3041,4,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3041,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3041,4,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3041,4,Urinalysis,micro,"WBC 1/hpf, nitrite neg, LE neg",normal
+3041,5,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3041,5,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3041,5,Urinalysis,micro,"WBC 28/hpf, nitrite pos, LE pos",high
+3041,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3041,6,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3041,6,Urinalysis,micro,"WBC 5/hpf, nitrite neg, LE neg",normal
+3041,7,Sternal wound assessment,bedside,"Increased erythema around sternal incision, small area of warmth",high
+3041,7,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3041,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 39%, mild global hypokinesis, no significant valvular dysfunction",low
+3041,8,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3041,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3041,9,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3042,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3042,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 100 bpm, no ST changes",high
+3042,1,Troponin I,lab,0.04 ng/mL (post-operative elevation expected),normal
+3042,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3042,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3042,2,12-lead ECG,cardiac,"Sinus tachycardia 104 bpm, no ischemic changes",high
+3042,2,INR / Coagulation,lab,"INR 1.5, PT 16.5s, aPTT 40.2s",normal
+3042,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3042,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3042,2,Urinalysis,micro,"WBC 0/hpf, nitrite neg, LE neg",normal
+3042,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3042,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3042,4,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3042,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3043,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3043,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 100 bpm, post-CABG changes",normal
+3043,1,Troponin I,lab,0.21 ng/mL (post-operative elevation expected),info
+3043,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3043,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3043,1,Urinalysis,micro,"WBC 50/hpf, nitrite pos, LE pos",high
+3043,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3043,2,12-lead ECG,cardiac,"Sinus tachycardia 103 bpm, no ischemic changes",high
+3043,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 36.3s",normal
+3043,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3043,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3043,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3043,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3043,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3043,6,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3043,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3043,6,Blood glucose (fasting),lab,127 mg/dL,normal
+3043,7,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3043,7,Blood glucose (fasting),lab,144 mg/dL,info
+3044,1,Chest X-ray (portable),imaging,"Clear lung fields, drains in situ, sternotomy wires intact",normal
+3044,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 96 bpm, no ST changes",high
+3044,1,Troponin I,lab,0.23 ng/mL (post-operative elevation expected),info
+3044,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3044,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3044,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 98 bpm",high
+3044,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 28.3s",normal
+3044,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3044,3,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3044,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3044,4,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3044,5,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3044,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 58%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3044,6,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3044,6,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3044,7,Blood glucose (fasting),lab,107 mg/dL,normal
+3044,8,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3044,8,Blood glucose (fasting),lab,105 mg/dL,normal
+3045,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3045,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 94 bpm, no ST changes",high
+3045,1,Troponin I,lab,0.07 ng/mL (post-operative elevation expected),normal
+3045,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3045,2,INR / Coagulation,lab,"INR 1.1, PT 12.1s, aPTT 34.4s",normal
+3045,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3045,3,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3045,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3045,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 49%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3046,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3046,1,12-lead ECG,cardiac,"Sinus tachycardia, rate 101 bpm, no acute ST-T changes",high
+3046,1,Troponin I,lab,0.16 ng/mL (post-operative elevation expected),info
+3046,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3046,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3046,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 102 bpm",high
+3046,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 30.9s",normal
+3046,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3046,2,eGFR (calculated),lab,eGFR 55 mL/min/1.73m² (Cr 1.33),low
+3046,2,Blood glucose (fasting),lab,167 mg/dL,info
+3046,2,TSH (thyroid function),lab,TSH 3.13 mIU/L — within normal limits,normal
+3046,2,Serum magnesium,lab,"1.5 mg/dL — low, consider replacement",low
+3046,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3046,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3046,3,Blood glucose (fasting),lab,184 mg/dL,high
+3046,4,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3046,4,eGFR (calculated),lab,eGFR 55 mL/min/1.73m² (Cr 1.33),low
+3046,5,Sternal wound assessment,bedside,"Dry dressing, wound edges well-apposed, no concern",normal
+3046,5,Transthoracic echocardiogram (TTE),cardiac,"LVEF 57%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3047,1,Chest X-ray (portable),imaging,"Post-op changes, mediastinal drains in situ, no pneumothorax",normal
+3047,1,12-lead ECG,cardiac,"Sinus tachycardia, rate 102 bpm, no acute ST-T changes",high
+3047,1,Troponin I,lab,0.2 ng/mL (post-operative elevation expected),info
+3047,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3047,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3047,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3047,2,12-lead ECG,cardiac,"Sinus tachycardia 107 bpm, no ischemic changes",high
+3047,2,INR / Coagulation,lab,"INR 1.7, PT 18.7s, aPTT 40.5s",normal
+3047,2,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3047,2,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3047,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3047,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3047,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3047,3,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3047,4,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3047,4,Renal panel (BMP),lab,"Cr 1.81 (up from 1.39), BUN 27, K+ 4.0",high
+3047,4,Urine microscopy,micro,"Few granular casts, no RBC casts",info
+3047,5,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3047,6,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3047,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3047,7,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3047,9,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3047,9,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3047,10,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3048,1,Chest X-ray (portable),imaging,"Bilateral atelectasis, mediastinal drains in situ, no pneumothorax",info
+3048,1,12-lead ECG,cardiac,"Atrial fibrillation, rate 116 bpm, no ST changes",high
+3048,1,Arterial blood gas (ABG),lab,"pH 7.32, pO2 68, pCO2 44, HCO3 21, Lactate 2.8 — respiratory acidosis",critical
+3048,1,Troponin I,lab,0.2 ng/mL (post-operative elevation expected),info
+3048,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3048,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3048,1,Urinalysis,micro,"WBC 46/hpf, nitrite pos, LE pos",high
+3048,2,Chest X-ray (portable),imaging,"Worsening left pleural effusion, bibasilar atelectasis",high
+3048,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 122 bpm",high
+3048,2,INR / Coagulation,lab,"INR 1.3, PT 14.3s, aPTT 29.9s",normal
+3048,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3048,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3048,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3048,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3048,3,Transthoracic echocardiogram (TTE),cardiac,"LVEF 40%, no significant valvular dysfunction",info
+3048,4,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3048,4,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3048,4,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3048,4,Urinalysis,micro,"WBC 17/hpf, nitrite neg, LE pos",high
+3048,5,Sternal wound assessment,bedside,"Sternal wound erythema 2cm, mild serous discharge, no dehiscence",high
+3048,5,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3048,5,Urinalysis,micro,"WBC 5/hpf, nitrite neg, LE neg",normal
+3048,6,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3048,6,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3048,6,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3048,6,Urinalysis,micro,"WBC 17/hpf, nitrite neg, LE pos",high
+3048,7,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3048,7,Blood cultures (aerobic + anaerobic),micro,No growth at 24 hours,info
+3048,7,Urinalysis,micro,"WBC 4/hpf, nitrite neg, LE neg",normal
+3048,7,Transthoracic echocardiogram (TTE),cardiac,"LVEF 49%, no significant valvular dysfunction",info
+3048,8,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3048,8,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3048,8,Urinalysis,micro,"WBC 2/hpf, nitrite neg, LE neg",normal
+3048,8,TSH (thyroid function),lab,TSH 1.45 mIU/L — within normal limits,normal
+3048,8,Serum magnesium,lab,2.0 mg/dL,normal
+3048,8,Renal panel (BMP),lab,"Cr 1.76 (up from 1.55), BUN 22, K+ 3.9",high
+3048,9,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3048,9,Blood cultures (aerobic + anaerobic),micro,Pending (48h incubation),info
+3048,9,Urinalysis,micro,"WBC 1/hpf, nitrite neg, LE neg",normal
+3048,10,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3048,10,TSH (thyroid function),lab,TSH 1.86 mIU/L — within normal limits,normal
+3048,10,Serum magnesium,lab,2.1 mg/dL,normal
+3049,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3049,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 99 bpm, post-CABG changes",normal
+3049,1,Troponin I,lab,0.04 ng/mL (post-operative elevation expected),normal
+3049,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3049,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 94 bpm",high
+3049,2,INR / Coagulation,lab,"INR 1.8, PT 19.8s, aPTT 31.6s",normal
+3049,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3049,2,Blood glucose (fasting),lab,172 mg/dL,info
+3049,2,TSH (thyroid function),lab,TSH 1.65 mIU/L — within normal limits,normal
+3049,2,Serum magnesium,lab,2.1 mg/dL,normal
+3049,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3049,3,Chest X-ray,imaging,"Mild residual left basal atelectasis, improving from prior",info
+3049,4,Sternal wound assessment,bedside,"Clean, dry, intact. No erythema, no discharge",normal
+3049,4,Blood glucose (fasting),lab,132 mg/dL,normal
+3049,4,Transthoracic echocardiogram (TTE),cardiac,"LVEF 50%, no pericardial effusion, graft flow adequate, no new RWMA",normal
+3050,1,Chest X-ray (portable),imaging,"Mild bilateral atelectasis, no consolidation or effusion",normal
+3050,1,12-lead ECG,cardiac,"Normal sinus rhythm, rate 98 bpm, post-CABG changes",normal
+3050,1,Troponin I,lab,0.16 ng/mL (post-operative elevation expected),info
+3050,1,Sternal wound assessment,bedside,"Intact, dry dressing, no erythema or discharge",normal
+3050,1,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3050,1,Urinalysis,micro,"WBC 0/hpf, nitrite neg, LE neg",normal
+3050,2,Chest X-ray (portable),imaging,"Improving atelectasis, small residual left effusion, drains in situ",info
+3050,2,12-lead ECG,cardiac,"Atrial fibrillation, ventricular rate 98 bpm",high
+3050,2,INR / Coagulation,lab,"INR 1.4, PT 15.4s, aPTT 28.8s",normal
+3050,2,Sternal wound assessment,bedside,"Healing well, sutures intact, no signs of infection",normal
+3050,2,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3050,2,TSH (thyroid function),lab,TSH 3.27 mIU/L — within normal limits,normal
+3050,2,Serum magnesium,lab,2.0 mg/dL,normal
+3050,3,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
+3050,3,Chest X-ray,imaging,"Persistent left pleural effusion, moderate. Consider drain management",high
+3050,3,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3050,3,Urinalysis,micro,"WBC 19/hpf, nitrite neg, LE pos",high
+3050,4,Sternal wound assessment,bedside,"Mild wound edge erythema, thin serous ooze, sutures intact",high
+3050,4,Blood cultures (aerobic + anaerobic),micro,No growth at 48 hours,normal
+3050,4,Urinalysis,micro,"WBC 3/hpf, nitrite neg, LE neg",normal
+3050,5,Sternal wound assessment,bedside,"Mild periwound erythema, dressing intact, no discharge",info
